@@ -2,52 +2,18 @@
 
 # SHIWNG
 
-**shiwng** — Independent builder · Open-source developer · AI enthusiast
-
-*Building software at the intersection of AI and engineering.*
-
 </div>
-
----
 
 ### About
 
-Independent technology enthusiast and open-source developer focused on AI/ML, applied AI, and building software.
+I build AI systems and the tooling around them: agents, automation, and the software that makes models useful outside a demo. Most of it is open source.
 
-I work hands-on: experimenting, prototyping, and shipping real things rather than collecting credentials. My work centres on practical execution, technical curiosity, and systems that do useful work — intelligent systems, AI agents, and automation built on leading AI models, coding agents, and developer tools.
+I test models and coding agents on real work and keep what holds up.
 
-I experiment with complex AI workflows at an exceptionally high scale — approximately **100 billion tokens per week**.
+### Projects
 
-```text
-identity    independent builder / hands-on engineer
-focus       AI/ML · applied AI · software
-approach    experiment → build → iterate
-```
+- **AI workflows**: multi-step pipelines that run real jobs
+- **Coding agents**: measured against real engineering tasks
+- **Intelligent systems**: models, tools and automation wired together
 
----
-
-### Projects and current experiments
-
-Current work is primarily experimental and open-source. Active lines of work:
-
-- **AI workflows at scale** — designing, testing, and refining complex, multi-step AI workflows
-- **Coding agents** — evaluating leading AI models and coding agents against real engineering tasks
-- **Intelligent systems** — prototypes that combine models, tools, and automation
-- **Open source** — building and contributing in public, where the work can be inspected and reused
-
-All public work is on GitHub:
-
-- Repositories — [github.com/shiwng?tab=repositories](https://github.com/shiwng?tab=repositories)
-- Profile repository — [shiwng/shiwng](https://github.com/shiwng/shiwng)
-
----
-
-### Contact
-
-<div align="center">
-
-[GitHub — @shiwng](https://github.com/shiwng)
-
-</div>
-
-<sub><div align="center">SHIWNG · Independent builder · AI / ML · Open source</div></sub>
+Everything public is on [GitHub](https://github.com/shiwng?tab=repositories).
